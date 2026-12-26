@@ -1,0 +1,7 @@
+cls,n_pos,AUC,CI_low,CI_high,AP
+any,131,0.929,0.894,0.961,0.94
+epidural,37,0.795,0.709,0.877,0.448
+intraparenchymal,53,0.886,0.832,0.931,0.715
+intraventricular,40,0.934,0.898,0.964,0.786
+subarachnoid,46,0.828,0.77,0.88,0.501
+subdural,44,0.801,0.732,0.859,0.471

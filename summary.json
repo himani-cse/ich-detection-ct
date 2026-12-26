@@ -1,0 +1,9 @@
+{
+  "threshold": 0.583,
+  "sensitivity": 0.84,
+  "specificity": 0.887,
+  "tp": 110,
+  "fp": 11,
+  "fn": 21,
+  "tn": 86
+}

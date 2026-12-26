@@ -1,0 +1,9 @@
+{
+  "auc_original": 0.929,
+  "auc_head_only": 0.922,
+  "auc_background_only": 0.532,
+  "auc_drop_ci95": [
+    -0.003,
+    0.019
+  ]
+}
