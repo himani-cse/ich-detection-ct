@@ -28,8 +28,8 @@ Split: 1,033 train / 215 validation / 228 test slices.
 
 For `any`, at a threshold of 0.583 chosen on the validation set only: **sensitivity 0.84, specificity 0.887** (TP 110, FN 21, FP 11, TN 86).
 
-![ROC, precision-recall and calibration](results/curves.png)
-![Grad-CAM examples](results/gradcam.png)
+![ROC, precision-recall and calibration](curves.png)
+![Grad-CAM examples](gradcam.png)
 
 ## Background check
 Heatmaps sometimes highlighted the scanner table, so I tested it directly by scoring the test set with the background blacked out (head only) and with the head blacked out (background only):
@@ -56,7 +56,7 @@ Removing the background changed AUC by -0.003 to +0.019 (95% CI), so there was n
 2. Open `ich_detection.ipynb` in Google Colab with a GPU runtime
 3. Run the cells from the top. The download step is slow (roughly 0.3-0.6 s per file) and resumable, and you can stop it early and continue with the files already downloaded
 
-The notebook is the record of the run that produced the numbers above. Cells share variables with earlier cells, so run them in order within one session. `results/slice_ids.csv` lists the exact 1,476 slices used for the reported results, and `results/best.pt` holds the trained weights.
+The notebook is the record of the run that produced the numbers above. Cells share variables with earlier cells, so run them in order within one session. `slice_ids.csv` lists the exact 1,476 slices used for the reported results, and `best.pt` holds the trained weights.
 
 ## Data and citation
 Flanders AE et al. The RSNA Brain CT Hemorrhage Dataset. *Radiology: Artificial Intelligence* 2020;2(3). The data is not included in this repository; follow the RSNA and Kaggle terms.
